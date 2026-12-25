@@ -13,7 +13,9 @@
 
 </div>
 
----
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="">
+</p>
 
 <a id="about"></a>
 
@@ -53,7 +55,9 @@
 - [Gumroad — 原地图下载页面](https://floonetwork.gumroad.com/l/floomap)
 - [YouTube — 原作发布宣传片](https://www.youtube.com/watch?v=BKcsoE5X4fc)
 
----
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="">
+</p>
 
 <a id="localization"></a>
 
@@ -90,7 +94,9 @@
 
 材质汉化主要针对影响游戏操作、任务推进及信息获取的文字内容。具有场景装饰意义的英文路标、店铺招牌及环境细节则尽可能保留，以维持原地图的美术风格与场景氛围。
 
----
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="">
+</p>
 
 <a id="showcase"></a>
 
@@ -118,7 +124,9 @@
 
 <!-- 原版与汉化版对比截图 -->
 
----
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="">
+</p>
 
 <a id="installation"></a>
 
@@ -151,7 +159,9 @@
 
 <!-- 待补充安装、运行、多人联机、资源包及兼容性问题。 -->
 
----
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="">
+</p>
 
 <a id="changelog"></a>
 
@@ -163,7 +173,9 @@
 
 后续版本更新记录与下载文件将在 [GitHub Releases](https://github.com/Lsummerin/Witchcraft-and-Wizardry-zh-CN/releases) 提供。
 
----
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="">
+</p>
 
 <a id="feedback"></a>
 
@@ -181,7 +193,9 @@
 
 原版地图自身的问题可参考 [原作者发布页面](https://www.planetminecraft.com/project/harry-potter-adventure-map-3347878/) 或 [原作 Discord](https://discord.gg/FsVvfEh)。
 
----
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="">
+</p>
 
 <a id="roadmap"></a>
 
@@ -230,7 +244,9 @@
 
 > 以上为开发目标，并非已实现的功能。具体技术方案、目标 1.20.x 小版本及发布时间将根据开发进度、测试结果与授权情况调整。
 
----
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="">
+</p>
 
 <a id="support"></a>
 
@@ -242,7 +258,9 @@
 
 也可以通过 [原地图下载页面](https://floonetwork.gumroad.com/l/floomap) 支持 The Floo Network 团队。
 
----
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="">
+</p>
 
 ### 关于原作与版权
 
