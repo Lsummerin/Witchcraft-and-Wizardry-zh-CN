@@ -1,0 +1,80 @@
+name: 游戏异常 / Bug
+description: 报告任务卡住、交互失效、界面或材质异常等。
+title: '[BUG] '
+body:
+- type: markdown
+  attributes:
+    value: '请描述可复现的游戏异常。如果可能，请注明原版地图是否也存在相同问题。
+
+
+      请先查看已有 Issues，避免重复反馈。截图或日志中请勿包含个人信息、服务器密码等敏感内容。'
+- type: input
+  id: version
+  attributes:
+    label: 汉化版本
+    description: 请填写实际安装的版本；不清楚可填未知。
+    placeholder: 例如 v1.0
+  validations:
+    required: true
+- type: input
+  id: minecraft
+  attributes:
+    label: Minecraft 版本
+    placeholder: 例如 1.16.3
+  validations:
+    required: true
+- type: dropdown
+  id: mode
+  attributes:
+    label: 游戏方式
+    options:
+    - 单人游戏
+    - 局域网联机（LAN）
+    - 独立服务器
+    - 其他 / 不确定
+  validations:
+    required: true
+- type: textarea
+  id: environment
+  attributes:
+    label: 客户端与服务端环境
+    description: OptiFine 版本、启动器、其他模组；多人游戏可补充服务端类型与版本。
+  validations:
+    required: false
+- type: textarea
+  id: location
+  attributes:
+    label: 任务或场景
+    description: 发生问题时所在位置、任务名称或阶段。
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: 复现步骤
+    placeholder: '1. ...
+
+      2. ...
+
+      3. ...'
+  validations:
+    required: true
+- type: textarea
+  id: actual
+  attributes:
+    label: 实际表现
+  validations:
+    required: true
+- type: textarea
+  id: expected
+  attributes:
+    label: 预期表现
+  validations:
+    required: true
+- type: textarea
+  id: attachments
+  attributes:
+    label: 截图、视频或日志
+    description: 可直接拖入截图，或粘贴相关日志片段；请删除敏感信息。
+  validations:
+    required: false

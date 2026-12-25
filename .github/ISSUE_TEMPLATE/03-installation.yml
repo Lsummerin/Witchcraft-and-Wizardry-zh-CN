@@ -1,0 +1,70 @@
+name: 安装与兼容性 / Installation
+description: 报告汉化安装、资源包加载、联机或客户端兼容性问题。
+title: '[安装] '
+body:
+- type: markdown
+  attributes:
+    value: '提交前请阅读仓库内的安装教程（docs/installation.md），确认文件路径及游戏版本。
+
+
+      请先查看已有 Issues，避免重复反馈。截图或日志中请勿包含个人信息、服务器密码等敏感内容。'
+- type: input
+  id: version
+  attributes:
+    label: 汉化版本
+    description: 请填写实际安装的版本；不清楚可填未知。
+    placeholder: 例如 v1.0
+  validations:
+    required: true
+- type: input
+  id: minecraft
+  attributes:
+    label: Minecraft 版本
+    placeholder: 例如 1.16.3
+  validations:
+    required: true
+- type: dropdown
+  id: mode
+  attributes:
+    label: 游戏方式
+    options:
+    - 单人游戏
+    - 局域网联机（LAN）
+    - 独立服务器
+    - 其他 / 不确定
+  validations:
+    required: true
+- type: textarea
+  id: environment
+  attributes:
+    label: 客户端与服务端环境
+    description: OptiFine 版本、启动器、其他模组；多人游戏可补充服务端类型与版本。
+  validations:
+    required: false
+- type: input
+  id: os
+  attributes:
+    label: 操作系统
+    placeholder: 例如 Windows 11 / macOS / Linux
+  validations:
+    required: false
+- type: textarea
+  id: paths
+  attributes:
+    label: 安装路径及文件结构
+    description: 请提供数据包及资源包的相对路径、文件名，注意隐藏个人用户名。
+  validations:
+    required: true
+- type: textarea
+  id: problem
+  attributes:
+    label: 问题描述与已尝试的解决方法
+  validations:
+    required: true
+- type: textarea
+  id: attachments
+  attributes:
+    label: 截图、视频或日志
+    description: 可直接拖入截图，或粘贴相关日志片段；请删除敏感信息。
+  validations:
+    required: false

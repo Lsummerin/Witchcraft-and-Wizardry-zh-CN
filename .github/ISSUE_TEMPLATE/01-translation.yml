@@ -1,0 +1,47 @@
+name: 翻译纠错 / Translation
+description: 报告错译、漏译、术语不一致或文本显示异常。
+title: '[翻译] '
+body:
+- type: markdown
+  attributes:
+    value: '用于反馈汉化文本问题。
+
+
+      请先查看已有 Issues，避免重复反馈。截图或日志中请勿包含个人信息、服务器密码等敏感内容。'
+- type: input
+  id: version
+  attributes:
+    label: 汉化版本
+    description: 请填写实际安装的版本；不清楚可填未知。
+    placeholder: 例如 v1.0
+  validations:
+    required: true
+- type: input
+  id: location
+  attributes:
+    label: 文本位置
+    description: 填写 NPC、任务、物品、菜单或场景名称。
+    placeholder: 例如：麦格教授 / 分院仪式
+  validations:
+    required: true
+- type: textarea
+  id: current
+  attributes:
+    label: 当前文本或问题描述
+    description: 尽量提供游戏内原文或具体异常。
+  validations:
+    required: true
+- type: textarea
+  id: suggested
+  attributes:
+    label: 建议译文与理由
+    description: 可选；如有官方译名出处也可附上。
+  validations:
+    required: false
+- type: textarea
+  id: attachments
+  attributes:
+    label: 截图、视频或日志
+    description: 可直接拖入截图，或粘贴相关日志片段；请删除敏感信息。
+  validations:
+    required: false

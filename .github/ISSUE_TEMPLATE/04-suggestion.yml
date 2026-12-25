@@ -1,0 +1,36 @@
+name: 改进建议 / Suggestion
+description: 提出本地化、兼容性或项目体验改进建议。
+title: '[建议] '
+body:
+- type: markdown
+  attributes:
+    value: '欢迎提出可执行的改进建议。未来版本目标及进度请参考 README 的开发路线图。
+
+
+      请先查看已有 Issues，避免重复反馈。截图或日志中请勿包含个人信息、服务器密码等敏感内容。'
+- type: input
+  id: scope
+  attributes:
+    label: 涉及的内容
+    placeholder: 例如 术语、界面、材质、客户端兼容性
+  validations:
+    required: true
+- type: textarea
+  id: suggestion
+  attributes:
+    label: 具体建议
+  validations:
+    required: true
+- type: textarea
+  id: reason
+  attributes:
+    label: 提出建议的原因或预期效果
+  validations:
+    required: true
+- type: textarea
+  id: attachments
+  attributes:
+    label: 截图、视频或日志
+    description: 可直接拖入截图，或粘贴相关日志片段；请删除敏感信息。
+  validations:
+    required: false
