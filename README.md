@@ -1,13 +1,6 @@
-[README.md](https://github.com/user-attachments/files/36835169/README.md)
 <div align="center">
 
-<!-- 后续添加主视觉封面：<img src="./assets/banner.webp" width="100%" alt="Witchcraft and Wizardry"> -->
-
-# Witchcraft and Wizardry
-
-### 简体中文本地化项目
-
-Unofficial Simplified Chinese Localization
+<img src="./assets/banner.webp" width="100%" alt="Witchcraft and Wizardry — 简体中文本地化项目（非官方）">
 
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.16--1.16.5-487348?style=flat-square)
 ![Recommended](https://img.shields.io/badge/Recommended-1.16.3-B3955B?style=flat-square)
@@ -253,7 +246,7 @@ Unofficial Simplified Chinese Localization
 
 ### 关于原作与版权
 
-本项目为非官方简体中文本地化项目，与 The Floo Network、Minecraft 官方及《哈利·波特》相关权利方无官方隶属关系。原地图由 The Floo Network 开发，相关作品及素材的权利归各自权利人所有。
+本项目为非官方简体中文本地化项目，与 The Floo Network、Minecraft 官方及《哈利·波特》相关权利方无官方隶属关系。原地图由 The Floo Network 开发，相关作品及素材的权利归各自权利人所有。页面封面以原地图主菜单背景材质为基础，经过 AI 辅助视觉设计并叠加项目标题。
 
 <!-- 正式发布前，根据原作者授权情况补充具体分发与使用条款。 -->
 
