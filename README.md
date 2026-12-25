@@ -53,7 +53,7 @@
 - [Gumroad — 原地图下载页面](https://floonetwork.gumroad.com/l/floomap)
 - [YouTube — 原作发布宣传片](https://www.youtube.com/watch?v=BKcsoE5X4fc)
 
----
+![章节分隔线](./assets/divider.svg)
 
 <a id="localization"></a>
 
@@ -118,8 +118,7 @@
 
 <!-- 原版与汉化版对比截图 -->
 
----
-
+![章节分隔线](./assets/divider.svg)
 <a id="installation"></a>
 
 ## 04. 下载与安装 | Download & Installation
@@ -151,7 +150,7 @@
 
 <!-- 待补充安装、运行、多人联机、资源包及兼容性问题。 -->
 
----
+![章节分隔线](./assets/divider.svg)
 
 <a id="changelog"></a>
 
@@ -163,7 +162,7 @@
 
 后续版本更新记录与下载文件将在 [GitHub Releases](https://github.com/Lsummerin/Witchcraft-and-Wizardry-zh-CN/releases) 提供。
 
----
+![章节分隔线](./assets/divider.svg)
 
 <a id="feedback"></a>
 
@@ -181,7 +180,7 @@
 
 原版地图自身的问题可参考 [原作者发布页面](https://www.planetminecraft.com/project/harry-potter-adventure-map-3347878/) 或 [原作 Discord](https://discord.gg/FsVvfEh)。
 
----
+![章节分隔线](./assets/divider.svg)
 
 <a id="roadmap"></a>
 
@@ -230,7 +229,7 @@
 
 > 以上为开发目标，并非已实现的功能。具体技术方案、目标 1.20.x 小版本及发布时间将根据开发进度、测试结果与授权情况调整。
 
----
+![章节分隔线](./assets/divider.svg)
 
 <a id="support"></a>
 
@@ -242,7 +241,7 @@
 
 也可以通过 [原地图下载页面](https://floonetwork.gumroad.com/l/floomap) 支持 The Floo Network 团队。
 
----
+![章节分隔线](./assets/divider.svg)
 
 ### 关于原作与版权
 
