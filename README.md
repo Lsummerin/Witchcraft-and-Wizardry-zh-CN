@@ -13,7 +13,7 @@
 
 </div>
 
----
+![章节分隔线](./assets/divider.svg)
 
 <a id="about"></a>
 
