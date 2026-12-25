@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="40" viewBox="0 0 900 40" role="img" aria-labelledby="title">
+  <title id="title">Decorative gold four-point star divider</title>
+  <defs>
+    <linearGradient id="left" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#B3955B" stop-opacity="0"/>
+      <stop offset="0.34" stop-color="#B3955B" stop-opacity="0.70"/>
+      <stop offset="1" stop-color="#A88648"/>
+    </linearGradient>
+    <linearGradient id="right" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A88648"/>
+      <stop offset="0.66" stop-color="#B3955B" stop-opacity="0.70"/>
+      <stop offset="1" stop-color="#B3955B" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="star" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E4C78D"/>
+      <stop offset="0.6" stop-color="#BD9958"/>
+      <stop offset="1" stop-color="#987437"/>
+    </linearGradient>
+  </defs>
+  <path d="M24 20 L393 18.9 L419 20 L393 21.1 Z" fill="url(#left)"/>
+  <path d="M481 20 L507 18.9 L876 20 L507 21.1 Z" fill="url(#right)"/>
+  <path d="M425 17 L428 20 L425 23 L422 20 Z M475 17 L478 20 L475 23 L472 20 Z" fill="#B3955B"/>
+  <path d="M450 5 C452.6 15.5 454.5 17.4 465 20 C454.5 22.6 452.6 24.5 450 35 C447.4 24.5 445.5 22.6 435 20 C445.5 17.4 447.4 15.5 450 5 Z" fill="url(#star)" stroke="#A88648" stroke-width="0.55"/>
+  <path d="M450 8 L450 20 L462 20 L450 21.5 L450 32 L448.5 20 L438 20 L450 18.5 Z" fill="#F4DDA7" opacity="0.65"/>
+</svg>
