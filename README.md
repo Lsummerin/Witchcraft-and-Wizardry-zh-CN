@@ -133,12 +133,16 @@
 | 客户端 | 现阶段建议安装与游戏版本对应的 OptiFine |
 | 汉化语言 | 简体中文 |
 
+
 ### 文件下载
 
-- 原版地图：[The Floo Network — Gumroad](https://floonetwork.gumroad.com/l/floomap)
-- 汉化补丁：将在 [GitHub Releases](https://github.com/Lsummerin/Witchcraft-and-Wizardry-zh-CN/releases) 发布。
+| 原版地图 | 简体中文汉化 |
+| :---: | :---: |
+| [![获取原版地图](./assets/download-original.svg)](https://floonetwork.gumroad.com/l/floomap) | [![查看汉化发布](./assets/download-localization.svg)](https://github.com/Lsummerin/Witchcraft-and-Wizardry-zh-CN/releases) |
+| [原版地图下载（Gumroad）](https://floonetwork.gumroad.com/l/floomap) | [汉化版本发布页（GitHub Releases）](https://github.com/Lsummerin/Witchcraft-and-Wizardry-zh-CN/releases) |
 
-<!-- 待确定补丁文件名称、原版地图版本及最终分发形式。 -->
+> 当前汉化版本仍在最终校验中，暂未正式发布。
+
 
 ### 安装教程
 
