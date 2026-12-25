@@ -182,17 +182,23 @@
 
 ## 06. 问题反馈 | Feedback
 
-如在游玩过程中发现错译、漏译、术语不一致、文字显示异常或其他可能与汉化有关的问题，欢迎通过 [GitHub Issues](https://github.com/Lsummerin/Witchcraft-and-Wizardry-zh-CN/issues) 提交反馈。
 
-为便于复现和定位问题，建议提供以下信息：
+## 06. 问题反馈 | Feedback
 
-- Minecraft 版本及汉化版本
-- 客户端环境（如 OptiFine 版本、其他模组）
-- 涉及的任务、角色、物品或场景
-- 问题描述、复现步骤及游戏截图
-- 建议译文（如有）
+如发现错译、漏译、游戏异常或安装问题，欢迎通过 GitHub Issues 提交反馈。提交前请先查看已有问题，避免重复报告。
 
-原版地图自身的问题可参考 [原作者发布页面](https://www.planetminecraft.com/project/harry-potter-adventure-map-3347878/) 或 [原作 Discord](https://discord.gg/FsVvfEh)。
+| 反馈类型 | 适用范围 | 提交入口 |
+| :--- | :--- | :---: |
+| 翻译纠错 | 错译、漏译、术语不一致、文本显示异常 | [提交纠错](https://github.com/Lsummerin/Witchcraft-and-Wizardry-zh-CN/issues/new?template=01-translation.yml) |
+| 游戏异常 | 任务卡住、交互异常、材质及界面问题 | [报告 BUG](https://github.com/Lsummerin/Witchcraft-and-Wizardry-zh-CN/issues/new?template=02-bug.yml) |
+| 安装与兼容性 | 文件替换、资源包、多人联机及客户端问题 | [报告安装问题](https://github.com/Lsummerin/Witchcraft-and-Wizardry-zh-CN/issues/new?template=03-installation.yml) |
+| 改进建议 | 本地化、兼容性及游戏体验优化 | [提交建议](https://github.com/Lsummerin/Witchcraft-and-Wizardry-zh-CN/issues/new?template=04-suggestion.yml) |
+
+[查看已有问题](https://github.com/Lsummerin/Witchcraft-and-Wizardry-zh-CN/issues) ·
+[选择反馈类型](https://github.com/Lsummerin/Witchcraft-and-Wizardry-zh-CN/issues/new/choose) ·
+[安装教程](./docs/installation.md)
+
+> 反馈时请尽可能提供汉化版本、问题出现的位置及截图。涉及游戏机制的问题，如有条件，请先确认原版地图是否也存在同样的问题。
 
 ![章节分隔线](./assets/divider.svg)
 
