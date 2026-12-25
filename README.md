@@ -144,15 +144,253 @@
 > 当前汉化版本仍在最终校验中，暂未正式发布。
 
 
+
 ### 安装教程
 
-<!-- 待补充数据包、资源包及其他必要文件的具体安装与替换步骤。 -->
+> [!IMPORTANT]
+> 推荐使用 Minecraft Java Edition 1.16.3，并安装对应版本的 OptiFine。
+> 本项目目前不支持 Minecraft 基岩版及 1.20 等尚未适配的游戏版本。
 
-安装汉化前，建议备份原版地图及已有存档。请勿直接使用 Minecraft 1.20 或其他未适配的游戏版本打开当前地图。
+#### Step 1. 安装游戏及 OptiFine
 
-### 常见问题
+1. 安装 Minecraft Java Edition 1.16.3。
+2. 前往 [OptiFine 官网](https://optifine.net/downloads)，下载对应游戏版本的 OptiFine。
+3. 安装 OptiFine，并在游戏启动器中选择对应的游戏配置。
+4. 启动一次游戏，确认能够正常进入主菜单后退出。
 
-<!-- 待补充安装、运行、多人联机、资源包及兼容性问题。 -->
+#### Step 2. 安装原版地图
+
+1. 前往 [原版地图下载页面](https://floonetwork.gumroad.com/l/floomap)。
+2. 下载标准版地图（Normal Version）。
+3. 将下载的地图压缩包解压。
+4. 将解压后的地图存档文件夹移动至 Minecraft 的 `saves` 目录。
+
+各操作系统的默认存档路径：
+
+| 操作系统 | 存档路径 |
+| :--- | :--- |
+| Windows | `%APPDATA%\.minecraft\saves` |
+| macOS | `~/Library/Application Support/minecraft/saves` |
+| Linux | `~/.minecraft/saves` |
+
+如果使用 PCL、HMCL、Prism Launcher 等第三方启动器，并启用了版本隔离，请进入对应游戏实例的目录，找到其中的 `saves` 文件夹。
+
+打开地图文件夹后，应当能够直接看到 `level.dat`、`datapacks`、`region` 和 `resources.zip` 等文件及目录。
+
+如果无法在游戏中找到地图，请检查是否多解压了一层文件夹。
+
+#### Step 3. 安装汉化数据包
+
+1. 前往本项目的 [GitHub Releases](https://github.com/Lsummerin/Witchcraft-and-Wizardry-zh-CN/releases) 下载汉化数据包。
+2. 解压下载的汉化数据包。
+3. 找到其中的 `hp` 文件夹。
+4. 进入原版地图存档的 `datapacks` 文件夹。
+5. 将汉化后的 `hp` 文件夹复制进去，并合并、覆盖同名文件。
+
+目标路径：
+
+```text
+.minecraft/saves/Witchcraft and Wizardry/datapacks/hp/
+```
+
+正确的目录结构：
+
+```text
+datapacks/
+└── hp/
+    ├── pack.mcmeta
+    └── data/
+        └── hp/
+            └── functions/
+```
+
+请勿将数据包放入 Minecraft 的 `resourcepacks` 或 `mods` 目录，也不要手动删除其他数据包及未被汉化的原始文件。
+
+#### Step 4. 安装汉化资源包
+
+1. 下载本项目提供的简体中文汉化资源包。
+2. 将下载的 ZIP 文件重命名为 `resources.zip`。
+3. 进入原版地图存档的根目录。
+4. 使用汉化后的 `resources.zip` 替换原有的同名文件。
+
+目标路径：
+
+```text
+.minecraft/saves/Witchcraft and Wizardry/resources.zip
+```
+
+资源包无需解压。
+
+打开 `resources.zip` 后，应当能够直接看到以下内容：
+
+```text
+resources.zip
+├── assets/
+├── licenses/
+├── pack.mcmeta
+└── pack.png
+```
+
+> [!CAUTION]
+> Windows 默认可能会隐藏已知文件类型的扩展名。
+> 请确认最终文件名称为 `resources.zip`，而不是 `resources.zip.zip`。
+
+#### Step 5. 检查文件结构
+
+完成上述操作后，地图存档的主要目录结构应如下所示：
+
+```text
+Witchcraft and Wizardry/
+├── datapacks/
+│   └── hp/
+│       ├── data/
+│       └── pack.mcmeta
+├── region/
+├── data/
+├── level.dat
+├── icon.png
+└── resources.zip
+```
+
+其中：
+
+- `datapacks/hp/` 为应用汉化后的数据包。
+- `resources.zip` 为简体中文汉化资源包。
+- 其他地图文件保持原样。
+
+#### Step 6. 游戏设置
+
+启动 Minecraft，并在游戏设置中进行以下调整：
+
+| 设置项目 | 推荐设置 |
+| :--- | :--- |
+| 游戏语言 | 简体中文（中国） |
+| 强制使用 Unicode 字体 | 关闭 |
+| 自定义字体（Custom Fonts） | 开启 |
+| 自定义物品（Custom Items） | 开启 |
+| 自定义界面（Custom GUIs） | 开启 |
+
+如果游戏内的自定义图标显示异常，请优先检查是否开启了强制使用 Unicode 字体。
+
+如果按 F 键无法开始游戏或进行交互，请检查控制设置中的按键绑定。
+
+#### Step 7. 开始游戏
+
+进入 Minecraft 的单人游戏界面，选择 Witchcraft and Wizardry 地图。
+
+地图加载后，游戏将自动应用存档目录下的汉化资源包，无需在资源包设置中再次手动启用。
+
+---
+
+### 多人联机 | Multiplayer
+
+地图支持最多 4 名玩家共同游玩，可通过局域网联机或独立服务器进行多人游戏。
+
+> [!IMPORTANT]
+> 多人游戏中的每位玩家均需安装对应版本的 OptiFine 及简体中文资源包。
+> 仅在房主或服务器中安装汉化文件，并不会自动为其他玩家加载汉化资源包。
+
+#### 方式一：局域网联机（LAN）
+
+房主：
+
+1. 按照前文的单人游戏安装教程完成地图及汉化安装。
+2. 进入地图，按 Esc 打开游戏菜单。
+3. 选择「对局域网开放」。
+4. 其他玩家通过多人游戏界面加入房主的世界。
+
+其他玩家需要单独下载并启用简体中文资源包，具体操作见下方「客户端资源包安装」。
+
+#### 方式二：独立服务器（Dedicated Server）
+
+推荐使用 Minecraft 1.16.3 原版服务端（Vanilla Server）。
+
+为避免第三方服务端对原版游戏机制的修改影响地图运行，暂不推荐使用 Paper、Spigot 等未经兼容性验证的服务端。
+
+##### Step 1. 导入地图存档
+
+1. 下载并配置 Minecraft Java Edition 1.16.3 服务端。
+2. 启动一次服务器，生成必要的配置文件后关闭服务器。
+3. 按照前文教程完成原版地图的汉化安装。
+4. 将完整的汉化地图存档文件夹复制至服务器根目录。
+5. 将地图文件夹重命名为 `Witchcraft-and-Wizardry`。
+
+服务器目录结构示例：
+
+```text
+Minecraft-Server/
+├── server.jar
+├── server.properties
+├── eula.txt
+└── Witchcraft-and-Wizardry/
+    ├── datapacks/
+    │   └── hp/
+    ├── region/
+    ├── data/
+    ├── level.dat
+    └── resources.zip
+```
+
+如果使用服务器托管平台，也可以通过控制面板的世界上传或存档导入功能导入地图。
+
+##### Step 2. 修改服务器配置
+
+使用文本编辑器打开服务器根目录下的 `server.properties`，检查并修改以下配置：
+
+```properties
+level-name=Witchcraft-and-Wizardry
+enable-command-block=true
+allow-flight=true
+spawn-protection=0
+max-players=4
+pvp=false
+```
+
+| 配置项 | 说明 |
+| :--- | :--- |
+| `level-name` | 必须与导入的地图文件夹名称一致 |
+| `enable-command-block` | 启用命令方块，确保地图相关机制正常运行 |
+| `allow-flight` | 允许飞行，避免部分魔咒及飞行机制触发服务器限制 |
+| `spawn-protection` | 关闭原版出生点保护 |
+| `max-players` | 推荐将最大玩家人数限制为 4 人 |
+| `pvp` | 建议关闭玩家之间的伤害 |
+
+保存配置文件后，重新启动服务器。
+
+##### Step 3. 加入服务器
+
+1. 所有玩家使用与服务器一致的 Minecraft 版本。
+2. 安装对应版本的 OptiFine。
+3. 下载并启用本项目的简体中文资源包。
+4. 进入多人游戏界面，添加服务器地址并连接。
+
+建议所有参与游戏的玩家到齐后，再正式开始地图剧情。
+
+
+**其他玩家：**
+
+- 安装对应游戏版本及 OptiFine。
+- 下载相同版本的简体中文汉化资源包。
+- 将资源包 ZIP 文件放入客户端的 `resourcepacks` 文件夹。
+- 在游戏设置中手动启用汉化资源包。
+
+其他玩家无需重复安装汉化数据包。
+
+---
+
+### 已有存档升级
+
+如果已经开始游玩原版地图，或者需要更新至新版汉化补丁：
+
+1. 完全退出游戏。
+2. 备份整个地图存档。
+3. 按照上述步骤覆盖汉化数据包及资源包。
+4. 重新进入游戏，检查当前任务、物品及角色对话是否正常。
+
+已有存档的兼容性可能因地图版本及游戏进度而有所不同。
+
+建议首次体验本项目的玩家使用全新的原版地图存档。
+
 
 ![章节分隔线](./assets/divider.svg)
 
