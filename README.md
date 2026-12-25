@@ -219,11 +219,15 @@
 
 ## 08. 支持项目 | Support
 
-如果你喜欢这个汉化项目，欢迎为本仓库点亮 Star、分享项目或提交问题反馈。
+如果你喜欢本项目，欢迎为仓库点亮 Star、分享项目，或通过 GitHub Issues 提交反馈与改进建议。
 
-<!-- 自愿赞助渠道待确定，确认相关授权后再添加链接。 -->
+[![点亮 Star](./assets/support-star.svg)](https://github.com/Lsummerin/Witchcraft-and-Wizardry-zh-CN)
 
-也可以通过 [原地图下载页面](https://floonetwork.gumroad.com/l/floomap) 支持 The Floo Network 团队。
+[GitHub 项目主页](https://github.com/Lsummerin/Witchcraft-and-Wizardry-zh-CN) ·
+[问题反馈](https://github.com/Lsummerin/Witchcraft-and-Wizardry-zh-CN/issues)
+
+也欢迎通过 [原地图发布页面](https://floonetwork.gumroad.com/l/floomap) 支持原作团队 The Floo Network。
+
 
 ![章节分隔线](./assets/divider.svg)
 
