@@ -81,23 +81,49 @@
 
 ## 03. 实机展示 | Showcase
 
-<!-- 待补充宣传视频及实机截图；正式发布前替换以下占位内容。 -->
+以下为简体中文版本的游戏实机展示。
 
-### 角色对话
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="./assets/screenshots/characters.png"><img src="./assets/screenshots/characters.png" alt="可互动角色" width="100%"></a>
+      <br><strong>可互动角色</strong>
+      <br><sub>与角色交流，体验剧情对白，了解魔法世界的背景与故事。</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="./assets/screenshots/quests.png"><img src="./assets/screenshots/quests.png" alt="任务系统" width="100%"></a>
+      <br><strong>任务系统</strong>
+      <br><sub>通过任务追踪与目标提示，明确冒险方向。</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="./assets/screenshots/map.png"><img src="./assets/screenshots/map.png" alt="地图系统" width="100%"></a>
+      <br><strong>地图系统</strong>
+      <br><sub>使用活点地图，快速前往已解锁的地标。</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="./assets/screenshots/items.png"><img src="./assets/screenshots/items.png" alt="原创物品" width="100%"></a>
+      <br><strong>原创物品</strong>
+      <br><sub>收集并使用各类自定义道具、装备与魔药。</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="./assets/screenshots/spells.png"><img src="./assets/screenshots/spells.png" alt="魔咒系统" width="100%"></a>
+      <br><strong>魔咒系统</strong>
+      <br><sub>随主线推进解锁九种魔咒，辅助战斗、解谜与探索。</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="./assets/screenshots/interface.png"><img src="./assets/screenshots/interface.png" alt="自定义界面" width="100%"></a>
+      <br><strong>自定义界面</strong>
+      <br><sub>自定义 HUD、操作提示及任务面板，方便游戏内交互。</sub>
+    </td>
+  </tr>
+</table>
 
-<!-- 实机截图 -->
+<sub>魔咒展示图中的中英文名称为后期标注。</sub>
 
-### 任务系统
-
-<!-- 实机截图 -->
-
-### 物品与游戏界面
-
-<!-- 实机截图 -->
-
-### 魔咒系统
-
-<!-- 实机截图 -->
 
 ### 材质本地化
 
