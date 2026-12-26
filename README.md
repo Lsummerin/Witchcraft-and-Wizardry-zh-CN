@@ -123,7 +123,7 @@
 
 | 原版地图 | 简体中文汉化 |
 | :---: | :---: |
-| [![获取原版地图](./assets/download-original.svg)](https://floonetwork.gumroad.com/l/floomap) | [![查看汉化发布](./assets/download-localization.svg)](https://github.com/Lsummerin/Witchcraft-and-Wizardry-zh-CN/releases) |
+| [![获取原版地图](./assets/download-original.png)](https://floonetwork.gumroad.com/l/floomap) | [![查看汉化发布](./assets/download-localization.png)](https://github.com/Lsummerin/Witchcraft-and-Wizardry-zh-CN/releases) |
 | [原版地图下载（Gumroad）](https://floonetwork.gumroad.com/l/floomap) | [汉化版本发布页（GitHub Releases）](https://github.com/Lsummerin/Witchcraft-and-Wizardry-zh-CN/releases) |
 
 > 当前汉化版本仍在最终校验中，暂未正式发布。
