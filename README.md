@@ -199,16 +199,28 @@
 
 <a id="support"></a>
 
+
 ## 08. 支持项目 | Support
 
-如果你喜欢本项目，欢迎为仓库点亮 Star、分享项目，或通过 GitHub Issues 提交反馈与改进建议。
+如果你喜欢本项目，欢迎通过点亮 Star、分享项目或提交反馈等方式支持汉化项目的维护与更新。
 
 [![点亮 Star](./assets/support-star.svg)](https://github.com/Lsummerin/Witchcraft-and-Wizardry-zh-CN)
 
-[GitHub 项目主页](https://github.com/Lsummerin/Witchcraft-and-Wizardry-zh-CN) ·
-[问题反馈](https://github.com/Lsummerin/Witchcraft-and-Wizardry-zh-CN/issues)
+### 支持汉化项目
 
-也欢迎通过 [原地图发布页面](https://floonetwork.gumroad.com/l/floomap) 支持原作团队 The Floo Network。
+[![爱发电](https://img.shields.io/badge/爱发电-支持汉化项目-946CE6?style=for-the-badge)](https://afdian.com/a/Lsummerin)
+[![Bilibili](https://img.shields.io/badge/Bilibili-充电支持-00AEEC?style=for-the-badge&logo=bilibili&logoColor=white)](https://space.bilibili.com/13531139)
+
+本汉化项目免费提供，所有赞助均为自愿行为，不影响下载、游玩及后续汉化更新。
+
+### 支持原作团队
+
+感谢 The Floo Network 及所有参与原地图创作的成员。
+
+如果你喜欢这张地图，也欢迎前往原作发布页面支持他们。
+
+[The Floo Network · 原地图发布页面](https://floonetwork.gumroad.com/l/floomap)
+
 
 
 ![章节分隔线](./assets/divider.svg)
