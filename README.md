@@ -151,11 +151,14 @@
 
 ## 05. 版本记录 | Changelog
 
-当前状态：**最终校验中，尚未正式发布。**
 
-<!-- 正式发布后，在此处添加实际版本号、发布日期、更新内容及对应 Release 链接。 -->
+## 05. 版本记录 | Changelog
 
-后续版本更新记录与下载文件将在 [GitHub Releases](https://github.com/Lsummerin/Witchcraft-and-Wizardry-zh-CN/releases) 提供。
+各版本的更新内容、翻译修正及问题修复均记录于独立的版本日志中。
+
+- [📋 查看完整版本记录](./CHANGELOG.md)
+- [📦 查看历史版本及下载](https://github.com/Lsummerin/Witchcraft-and-Wizardry-zh-CN/releases)
+
 
 ![章节分隔线](./assets/divider.svg)
 
