@@ -149,8 +149,6 @@
 
 <a id="changelog"></a>
 
-## 05. 版本记录 | Changelog
-
 
 ## 05. 版本记录 | Changelog
 
