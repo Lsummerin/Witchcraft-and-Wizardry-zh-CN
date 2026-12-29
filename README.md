@@ -181,6 +181,17 @@
 
 > 反馈时请尽可能提供汉化版本、问题出现的位置及截图。涉及游戏机制的问题，如有条件，请先确认原版地图是否也存在同样的问题。
 
+### 剧情与玩法相关问题 | Gameplay & Walkthrough
+
+如果在游玩过程中遇到剧情推进、任务流程、谜题解答、物品获取或其他与原地图玩法相关的问题，建议优先查阅以下渠道：
+
+- [Witchcraft and Wizardry Wiki](https://floonetwork.fandom.com/wiki/Witchcraft_And_Wizardry_Wiki) — 游戏攻略、任务流程及相关资料。
+- [The Floo Network 官方 Discord](https://discord.gg/FsVvfEh) — 原作社区、常见问题及玩家交流。
+
+本项目的 GitHub Issues 主要用于收集汉化错误、文本及材质显示异常、安装问题与改进建议。
+
+> Wiki 及社区讨论可能包含剧情剧透，建议根据当前游戏进度选择性查阅。
+
 ![章节分隔线](./assets/divider.svg)
 
 <a id="roadmap"></a>
